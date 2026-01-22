@@ -4,6 +4,9 @@ public class Contacto {
     private Long id;
     private String nombre;
 
+    public Contacto() {
+    }
+
     public String getTelefono() {
         return telefono;
     }
@@ -33,5 +36,14 @@ public class Contacto {
 
     public Long getId(){
         return id;
+    }
+
+    @Override
+    public String toString() {
+        return "Contacto{" +
+                "id=" + id +
+                ", nombre='" + nombre + '\'' +
+                ", telefono='" + telefono + '\'' +
+                '}';
     }
 }
